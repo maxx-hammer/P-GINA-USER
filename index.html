@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIS - Pré-cadastro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="main-wrapper">
+        <header>
+            <div class="header-left">
+                <button class="button-home" onclick="window.location.href='01_pagina_inicial_user.html'">Início</button>
+                <button class="botaologin" onclick="window.location.href='03_login_user.html'">Login</button>
+            </div>
+            <div class="header-right">
+                <a href="04_sobre_nos.html" class="btn-sobre-nos">Sobre Nós</a>
+            </div>
+        </header>
+
+        <main class="container">
+            <div class="section">
+                <div class="login-card">
+                    <h2>Pré cadastro</h2>
+                    <form>
+                        <div class="input-group">
+                            <label for="nome">Nome:</label>
+                            <input type="text" id="nome" placeholder="Digite seu nome" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="nascimento">Data de Nascimento:</label>
+                            <input type="date" id="nascimento" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="cpf">CPF:</label>
+                            <input type="text" id="cpf" placeholder="000.000.000-00">
+                        </div>
+                        <div class="input-group">
+                            <label for="telefone">Telefone:</label>
+                            <input type="tel" id="telefone" placeholder="(00) 00000-0000">
+                        </div>
+                        <button type="submit" class="button-form">Cadastrar</button>
+                    </form>
+                </div>
+
+                <div class="section-img">
+                    <img src=".//Médico.png" alt="Médico">
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <div class="footer-segment">
+            <p>&copy; 2026 SIS - Sistema Integrado de Saúde. Todos os direitos reservados.</p>
+        </div>
+        <div class="footer-segment">
+            <div class="item-contato">
+                <img src="./whatsapp.png" alt="Zap">
+                <span>+55 82 9120-9854</span>
+            </div>
+        </div>
+        <div class="footer-segment">
+            <div class="item-contato">
+                <img src="./instagram.png" alt="Insta">
+                <span>@Sistema_Integrado_de_Saúde</span>
+            </div>
+        </div>
+    </footer>
+
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>new window.VLibras.Widget('https://vlibras.gov.br/app');</script>
+</body>
+
+</html>

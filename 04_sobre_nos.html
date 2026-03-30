@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre nós</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!--cabecalho4 é a área onde está o botão-->
+    <header>
+        <div class="header-left">
+            <button class="button-home" onclick="window.location.href='01_pagina_inicial_user.html'">Início</button>
+        </div>
+    </header>
+    <main class="conteudo5">
+        <section class="titulo5">
+            <p class="sis">Sistema Integrado de Saúde</p>
+        </section>
+        <section class="texto5">
+            <p class="descricao">
+                O SIS é um hospital dedicado ao cuidado integral da saúde, unindo excelência médica, tecnologia moderna
+                e atendimento humanizado.
+                Trabalhamos com uma equipe multidisciplinar qualificada, focada em oferecer diagnósticos precisos,
+                tratamentos eficazes e acompanhamento contínuo.
+                Nossa estrutura foi planejada para garantir segurança, conforto e eficiência, sempre com ética,
+                responsabilidade e respeito às pessoas.
+                No IntegraMed, cada paciente é cuidado de forma individual, com atenção, confiança e compromisso com a
+                qualidade de vida.
+            </p>
+
+        </section>
+        <!-- VLibras Widget -->
+        <div vw class="enabled">
+            <div vw-access-button class="active"></div>
+            <div vw-plugin-wrapper>
+                <div class="vw-plugin-top-wrapper"></div>
+            </div>
+        </div>
+
+        <footer>
+            <div class="footer-segment">
+                <p>&copy; 2026 SIS - Sistema Integrado de Saúde. Todos os direitos reservados.</p>
+            </div>
+            <div class="footer-segment">
+                <div class="item-contato">
+                    <img src="./whatsapp.png" alt="Zap">
+                    <span>+55 82 9120-9854</span>
+                </div>
+            </div>
+            <div class="footer-segment">
+                <div class="item-contato">
+                    <img src="./instagram.png" alt="Insta">
+                    <span>@Sistema_Integrado_de_Saúde</span>
+                </div>
+            </div>
+        </footer>
+
+
+        <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+        <script>
+            new window.VLibras.Widget('https://vlibras.gov.br/app');
+        </script>
+
+        <!-- Sistema de voz -->
+        <script>
+            let fala;
+            function lerTexto() {
+                const texto = document.body.innerText;
+                if (speechSynthesis.speaking) {
+                    speechSynthesis.cancel();
+                }
+                fala = new SpeechSynthesisUtterance(texto);
+                fala.lang = "pt-BR";
+                fala.rate = 1;
+                fala.pitch = 1;
+                speechSynthesis.speak(fala);
+            }
+
+            function pausarLeitura() {
+                if (speechSynthesis.speaking && !speechSynthesis.paused) {
+                    speechSynthesis.pause();
+                }
+            }
+
+            function pararLeitura() {
+                if (speechSynthesis.speaking) {
+                    speechSynthesis.cancel();
+                }
+            }
+        </script>
+
+    </main>
+
+
+</body>
+
+</html>
